@@ -1,5 +1,6 @@
 1.How to play.
-You join server and respawn in "Spawn".If you wants to join staff team you need to play on server 20+ every days in 21 you get privilege: experienced player(debug).With that privilege you can apply for staff.If you wants to real join staff team follow questions:1.Do you have staff EXP? 2.Your old. 3.Your nickname(not needed if you apply in server)(if you apply on pull requests you need to write nickname.).
+You join server and respawn in "Spawn".If you wants to join staff team you need to play on server 20+ every days in 21 you get privilege: experienced player(debug).With that privilege you can apply for staff.If you wants real to 
+join staff team follow questions:1.Do you have staff EXP? 2.Your old. 3.Your nickname(not needed if you apply in server)(if you apply on pull requests you need to write nickname.).
 
 2.Dungeons.
 Server have mobs.Please!Do not spawn mobs in spawn!Mobs can spawnkill!Pigs,cats,zombies, skeletons,spiders and more!
