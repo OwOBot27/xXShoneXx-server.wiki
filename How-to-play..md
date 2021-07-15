@@ -16,6 +16,8 @@ Rule 2:Do not warn players if you not have police EXP./Moderator EXP.
 Rule 3.Do not protect other buildings!
 Rule 4.Do not creating drama!
 Rule 5.Do not begging admin/staff!!!!!!!!!!
+Rule 6.Do not cursing!
+Rule 6.1.Do not write secret information please, passwords/other servers/or hacking codes.
 
 
 4.Ideas and bugs.
